@@ -1,0 +1,148 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a3c6e;
+    color: white;
+    padding: 10px 20px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    background: transparent;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    background: transparent;/*Explicity ensure no background override*/
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    background: transparent;/*Explicity ensure no background override*/
+}
+.menu a:hover{
+    text-decoration: underline;
+}
+.logout button{
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding:8px 14px;
+    cursor: pointer;
+    /* border-radius: 4px; */
+    font-size: 16px;
+}
+.logout button:hover{
+    background-color: #0d9321;
+}
+main{
+    flex: 1;
+}
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+footer{
+    background-color: #1a3c6e;
+    color: white;
+    text-align: center;
+    padding: 10px 0px;
+    font-size: 14px;
+}
+.copyright{
+    background: transparent;
+}
+
+.dashboard-banner{
+    width: 100%;
+    height: 40vh;
+    background:linear-gradient(to right, #1a3c6e, #9333ea);
+    /* background: linear-gradient(#e66465, #9198e5); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.dashboard-banner-content{
+    text-align: center;
+    background: transparent;
+}
+
+.dashboard-banner-content h1{
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background: transparent;
+    color: white;
+
+}
+.dashboard-banner-content p{
+    font-size: 1.2em;
+    background: transparent;
+    color: white;
+}
+
+.common-titles{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.common-titles-content{
+    text-align: center;
+    background: transparent;
+
+}
+.common-titles-content h1{
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    background: transparent;
+    color: #07101d;
+}
+.common-titles-content p{
+    font-size: 1.2em;
+    background: transparent;
+    color: #1a3c6e;
+
+}
+/*Our program Card*/
+.our-program-card{
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0 ,0 ,0 ,0 ,1);
+    background-color: white;
+}
+.our-program-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.our-program-card-content{
+    padding: 16px;
+    background: transparent;
+}
+.our-program-card-title{
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    background: transparent;
+}
+.our-program-card-description{
+    font-size: 14px;
+    color: #555;
+    background: transparent;
+}
+.our-programs{
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    background: transparent;
+}
+/*our values css*/
