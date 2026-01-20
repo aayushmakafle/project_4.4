@@ -116,7 +116,7 @@ footer{
     border: 1px solid #ccc;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0 ,0 ,0 ,0 ,1);
+    box-shadow: 0 2px 8px rgba(0 ,0 ,0 ,1);
     background-color: white;
 }
 .our-program-card img{
@@ -146,3 +146,187 @@ footer{
     background: transparent;
 }
 /*our values css*/
+.our-values-card{
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    color: #3b5998;
+    font-size: 1em;
+}
+.our-values-card .icon{
+height: 24px;
+width: 24px;
+margin-right: 10px;
+background: transparent;
+}
+.our-values-card .text{
+display: flex;
+flex-direction: column;
+font-weight: bold;
+background: transparent;
+}
+.our-values-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+    background: transparent;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.our-courses-card {
+    min-height: 300px;
+    width: 200px;
+    background: #1a3c6e;
+    border-radius: 8px;
+    margin: 30px
+}
+
+.our-courses-card img {
+    width: 100%;
+    height: 160px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 8px 8px 0px 0px;
+    
+
+}
+
+.courses-banner {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 25px;
+}
+
+.our-courses-description {
+    margin: 3px;
+    padding: 2px;
+    border: 1px solid black;
+    border-radius: 2px;
+    background-color: wheat;
+    min-width: 95%;
+    text-align: center;
+    color: black;
+    margin-top: 20px;
+}
+
+.common-year {
+    margin: 3px;
+    padding: 2px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    margin-top: 20px;
+
+}
+
+.courses-card-mini {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+    color: white;
+
+}
+.our-courses-card-image:hover{
+    opacity:60%
+}
+.our-courses-card:hover{
+    scale: 120%;
+}
+.common-semester{
+    background: transparent;
+}
+/*
+.common-courses-card{
+    width: 300px;
+    border: 1px solid #acc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0 ,0  ,0 ,1);
+    background-color: white;
+}
+.common-courses-card{
+    width: 100%;
+    height: 200px;
+}
+.common-courses-card-content{
+    padding: 16px;
+    background: transparent;
+}
+.common-courses-card-content-title{
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    background: transparent;
+}
+.common-courses-card-content-description{
+    font-size: 14px;
+    color: #555;
+    background: transparent;
+}
+.our-courses{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    background: transparent;
+}*/
+/*popup model*/
+.modal-overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0 ,0 ,0 ,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+/*Modal Box*/
+.modal-box{
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    max-width: 400px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0 ,0 ,0 ,0.3);
+}
+/*title*/
+.modal-title{
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+/*Close Button(X)*/
+.modal-close{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 22px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #555;
+}
+/*Content*/
+.modal-content{
+    font-size: 16px;
+}
+.add-title{
+    text-align: center;
+}
+.add-content p{
+    margin: 10px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
